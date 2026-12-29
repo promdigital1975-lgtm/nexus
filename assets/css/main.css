@@ -1919,6 +1919,26 @@ ul, ol {
     width: 100%;
   }
 
+  .trust-showcase > * {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .verifier-box {
+    padding: 20px 16px;
+  }
+
+  .verifier-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .verifier-form input,
+  .verifier-form .btn {
+    width: 100%;
+    flex: none;
+  }
+
   .footer-grid {
     grid-template-columns: 1fr;
   }
