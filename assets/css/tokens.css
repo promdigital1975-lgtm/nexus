@@ -1,0 +1,89 @@
+/* ==========================================================================
+   NEXUS Soluciones Financieras — Design Tokens Oficiales
+   Paleta verificada directamente de los logotipos PNG y Sección 13 del Manual.
+   Proporción visual: ~70% blanco, ~20% azul rey, ~10% turquesa.
+   ========================================================================== */
+
+:root {
+  /* Colores de marca oficiales */
+  --nexus-blue: #0C3D74;
+  --nexus-blue-dark: #082B54;
+  --nexus-blue-mid: #164F90;
+  --nexus-blue-soft: #EEF4FA;
+  --nexus-blue-tint: #F5F8FC;
+
+  --nexus-teal: #067580;
+  --nexus-teal-dark: #045A63;
+  --nexus-teal-soft: #E9F5F6;
+
+  /* Cian solo decorativo (nunca texto sobre blanco) */
+  --nexus-cyan: #00CFE8;
+
+  /* Neutros y superficies */
+  --nexus-white: #FFFFFF;
+  --nexus-surface: #F7F9FC;
+  --nexus-surface-alt: #F0F4F8;
+  --nexus-border: #D8E2EE;
+  --nexus-border-strong: #BAC9DC;
+
+  --nexus-ink: #162436;
+  --nexus-text: #545454;
+  --nexus-text-muted: #667080;
+
+  /* Estados semánticos accesibles */
+  --nexus-success: #0F6B4E;
+  --nexus-success-bg: #EBF7F2;
+  --nexus-warning: #8A5300;
+  --nexus-warning-bg: #FFF8EB;
+  --nexus-danger: #B42318;
+  --nexus-danger-bg: #FEF3F2;
+
+  /* Tipografía oficial propuesta en Sección 13 */
+  --font-heading: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Escala tipográfica fluida */
+  --text-xs: 0.8125rem;   /* 13px */
+  --text-sm: 0.9375rem;   /* 15px */
+  --text-base: 1rem;      /* 16px mínimo obligatorio */
+  --text-lg: 1.125rem;    /* 18px */
+  --text-xl: 1.25rem;     /* 20px */
+  --text-2xl: clamp(1.375rem, 2.2vw, 1.75rem);
+  --text-3xl: clamp(1.625rem, 3vw, 2.25rem);
+  --text-4xl: clamp(1.95rem, 4.2vw, 3rem);
+
+  /* Espaciado en múltiplos de 8px */
+  --space-1: 0.5rem;      /* 8px */
+  --space-2: 1rem;        /* 16px */
+  --space-3: 1.5rem;      /* 24px */
+  --space-4: 2rem;        /* 32px */
+  --space-5: 2.5rem;      /* 40px */
+  --space-6: 3rem;        /* 48px */
+  --space-8: 4rem;        /* 64px */
+  --space-10: 5rem;       /* 80px */
+  --space-12: 6rem;       /* 96px */
+
+  /* Radios y sombras limpias */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  --shadow-xs: 0 1px 2px rgba(12, 61, 116, 0.05);
+  --shadow-sm: 0 4px 14px rgba(12, 61, 116, 0.07);
+  --shadow-md: 0 12px 30px rgba(12, 61, 116, 0.10);
+  --shadow-lg: 0 20px 48px rgba(12, 61, 116, 0.14);
+
+  /* Contenedores y alturas fijas */
+  --container-max: 1200px;
+  --container-narrow: 860px;
+  --header-height: 76px;
+  --subnav-height: 52px;
+  --mobile-bar-height: 68px;
+
+  /* Transiciones */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 160ms var(--ease);
+  --transition-base: 240ms var(--ease);
+}

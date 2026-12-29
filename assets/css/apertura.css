@@ -1,0 +1,222 @@
+/* ==========================================================================
+   NEXUS Soluciones Financieras — Landing de Apertura (/apertura/)
+   Extrapolación estructural de la landing enfocada sin distracciones,
+   100% adaptada al tono responsable, paleta y contenidos oficiales de NEXUS.
+   ========================================================================== */
+
+.apertura-body {
+  background: linear-gradient(180deg, #F4F8FC 0%, var(--nexus-white) 42%, #F6FAFB 100%);
+  min-height: 100vh;
+}
+
+.apertura-header {
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid var(--nexus-border);
+  padding-block: 14px;
+}
+
+.apertura-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.apertura-header__back {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--nexus-blue);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--nexus-border);
+  background: var(--nexus-white);
+}
+
+.apertura-header__back:hover {
+  background: var(--nexus-blue-soft);
+}
+
+.apertura-main {
+  padding-block: clamp(2rem, 5vw, 4rem);
+}
+
+.apertura-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(2rem, 4.5vw, 3.5rem);
+  align-items: start;
+}
+
+.apertura-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--nexus-teal-soft);
+  color: var(--nexus-teal-dark);
+  border: 1px solid #C2E4E7;
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  margin-bottom: 18px;
+}
+
+.apertura-title {
+  font-size: clamp(1.9rem, 4vw, 2.85rem);
+  margin-bottom: 16px;
+}
+
+.apertura-lead {
+  font-size: clamp(1.02rem, 1.4vw, 1.15rem);
+  color: var(--nexus-text);
+  margin-bottom: 24px;
+}
+
+.apertura-status-box {
+  background: var(--nexus-blue);
+  color: var(--nexus-white);
+  border-radius: var(--radius-lg);
+  padding: 22px 24px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-md);
+}
+
+.apertura-status-box__head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--nexus-cyan);
+  margin-bottom: 8px;
+}
+
+.apertura-status-box p {
+  margin-bottom: 14px;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: var(--text-sm);
+}
+
+.apertura-meta-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.apertura-meta-chip {
+  background: rgba(255, 255, 255, 0.13);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  color: var(--nexus-white);
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+/* 3 pasos claros de la landing de apertura */
+.apertura-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: var(--space-5);
+}
+
+.apertura-step {
+  background: var(--nexus-white);
+  border: 1px solid var(--nexus-border);
+  border-radius: var(--radius-md);
+  padding: 20px;
+}
+
+.apertura-step__num {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--nexus-teal);
+  color: var(--nexus-white);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.9rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.apertura-step h2 {
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.apertura-step p {
+  font-size: var(--text-sm);
+  margin: 0;
+}
+
+.apertura-location {
+  margin-top: var(--space-4);
+  background: var(--nexus-white);
+  border: 1px solid var(--nexus-border);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.apertura-location__info {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: var(--text-sm);
+}
+
+.apertura-location__info svg {
+  color: var(--nexus-teal);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.apertura-footer {
+  border-top: 1px solid var(--nexus-border);
+  background: var(--nexus-white);
+  padding-block: 24px;
+  margin-top: var(--space-5);
+  font-size: var(--text-xs);
+  color: var(--nexus-text-muted);
+}
+
+.apertura-footer__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.apertura-footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+@media (max-width: 960px) {
+  .apertura-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .apertura-steps {
+    grid-template-columns: 1fr;
+  }
+}

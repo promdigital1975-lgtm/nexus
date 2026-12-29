@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apertura y orientación presencial - NEXUS Soluciones Financieras</title>
+  <meta name="description" content="Agenda tu sesión de orientación presencial en NEXUS Guatire. Conoce opciones de planes para carros, motos, casas y línea blanca con información clara y por escrito.">
+  <link rel="icon" type="image/png" href="../assets/brand/ICON.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="../assets/css/apertura.css">
+</head>
+<body class="apertura-body">
+  <a class="skip-link" href="#apertura-contenido">Ir al contenido principal</a>
+
+  <!-- Cabecera minimalista enfocada (sin menú largo para mantener concentración en la conversión) -->
+  <header class="apertura-header">
+    <div class="container apertura-header__inner">
+      <a class="brand-logo" href="../" aria-label="NEXUS Soluciones Financieras, ir al sitio principal">
+        <img src="../assets/brand/VERTICAL.png" alt="NEXUS Soluciones Financieras" width="176" height="38">
+      </a>
+      <a class="apertura-header__back" href="../">
+        <span>Ver sitio completo</span>
+        <span aria-hidden="true">&rarr;</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="apertura-contenido" class="apertura-main">
+    <div class="container">
+      <div class="apertura-grid">
+        <!-- Columna izquierda: Propuesta enfocada de apertura y orientación presencial -->
+        <div>
+          <span class="apertura-eyebrow">Jornada de apertura · Atención presencial en sede</span>
+          <h1 class="apertura-title">Conoce tu plan NEXUS en persona, con orientación clara y sin filas</h1>
+          <p class="apertura-lead">
+            Abrimos nuestra agenda de atención presencial para explicarte paso a paso las opciones vigentes para <strong>carros, motos, casas y línea blanca</strong>. Revisa requisitos, condiciones y plazos por escrito con un asesor oficial antes de decidir.
+          </p>
+
+          <!-- Bloque de estado de atención organizada (sin promesas ni urgencia artificial) -->
+          <div class="apertura-status-box">
+            <div class="apertura-status-box__head">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              <span data-bind="apertura.estadoBanner">Agenda abierta para recibir orientación presencial sin filas</span>
+            </div>
+            <p>
+              Cada orientación es personal y con horario confirmado, para responder tus cuatro preguntas clave antes de comprometerte: inicial y cuotas, cargos incluidos, condición de entrega y política de retiro.
+            </p>
+            <div class="apertura-meta-strip" aria-label="Categorías disponibles en orientación">
+              <span class="apertura-meta-chip">Carros</span>
+              <span class="apertura-meta-chip">Motos</span>
+              <span class="apertura-meta-chip">Casas</span>
+              <span class="apertura-meta-chip">Línea blanca</span>
+            </div>
+          </div>
+
+          <div class="btn-group">
+            <a class="btn btn--primary" href="#formulario-apertura">Agendar mi orientación &rarr;</a>
+            <a class="btn btn--outline-teal" href="#" data-wa-type="apertura">Prefiero escribir por WhatsApp</a>
+          </div>
+
+          <p class="hero__micro" style="margin-top: 12px; margin-bottom: 22px;">
+            Los planes están sujetos a condiciones, requisitos y disponibilidad vigentes. Agendar una orientación no constituye obligación de contratar ni aprobación.
+          </p>
+
+          <figure class="editorial-figure">
+            <img class="editorial-figure__img" src="../assets/img/oficina-sede.webp" alt="Espacio limpio y luminoso de atención presencial para revisar planes NEXUS" width="1200" height="675" loading="lazy">
+            <figcaption class="editorial-figure__caption">Espacio referencial de orientación presencial · Atención personalizada con horario confirmado.</figcaption>
+          </figure>
+        </div>
+
+        <!-- Columna derecha: Formulario de pre-registro rápido para la apertura -->
+        <div id="formulario-apertura" class="form-card">
+          <span class="card__tag">Paso 1 de 3 · Toma un par de minutos</span>
+          <h2 style="font-size: var(--text-2xl); margin-bottom: 6px;">Reserva tu orientación presencial</h2>
+          <p style="font-size: var(--text-sm); margin-bottom: 18px;">
+            Completa tus datos básicos. Te escribiremos desde nuestro canal oficial para confirmar el horario y qué conviene traer.
+          </p>
+
+          <form data-nexus-form="apertura" novalidate>
+            <div class="form-grid">
+              <div class="form-field form-field--full">
+                <label class="form-label" for="ap-nombre">Nombre y apellido <span class="req">*</span></label>
+                <input id="ap-nombre" class="form-input" name="nombre" type="text" required autocomplete="name" placeholder="Como quieres que te llamemos">
+                <span class="form-error" data-error-for="nombre"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="ap-whatsapp">WhatsApp <span class="req">*</span></label>
+                <input id="ap-whatsapp" class="form-input" name="whatsapp" type="tel" required autocomplete="tel" placeholder="Ejemplo: 0412 1234567">
+                <span class="form-error" data-error-for="whatsapp"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="ap-meta">¿Qué meta tienes? <span class="req">*</span></label>
+                <select id="ap-meta" class="form-select" name="meta" required>
+                  <option value="">Elige una opción</option>
+                  <option value="Carro">Carro</option>
+                  <option value="Moto">Moto</option>
+                  <option value="Casa">Casa</option>
+                  <option value="Línea blanca">Línea blanca</option>
+                </select>
+                <span class="form-error" data-error-for="meta"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="ap-ciudad">Ciudad o sede <span class="req">*</span></label>
+                <input id="ap-ciudad" class="form-input" name="ciudad" type="text" required value="Guatire" placeholder="Ej.: Guatire">
+                <span class="form-error" data-error-for="ciudad"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="ap-horario">Franja preferida</label>
+                <select id="ap-horario" class="form-select" name="horario">
+                  <option value="Mañana (9:00 a. m. - 12:00 m.)">Mañana (9:00 a. m. – 12:00 m.)</option>
+                  <option value="Tarde (1:30 p. m. - 4:30 p. m.)">Tarde (1:30 p. m. – 4:30 p. m.)</option>
+                  <option value="Orientación primero por WhatsApp">Primero por WhatsApp</option>
+                </select>
+              </div>
+
+              <div class="form-field form-field--full">
+                <label class="form-label" for="ap-mensaje">¿Algún modelo o duda puntual? (opcional)</label>
+                <textarea id="ap-mensaje" class="form-textarea" name="mensaje" placeholder="No incluyas claves ni datos bancarios."></textarea>
+              </div>
+
+              <div class="form-field form-field--full">
+                <label class="checkbox-field">
+                  <input type="checkbox" name="consentimiento" required>
+                  <span>Autorizo a NEXUS a usar estos datos para responder mi solicitud, según la <a href="../privacidad/">Política de privacidad</a>.</span>
+                </label>
+                <span class="form-error" data-error-for="consentimiento"></span>
+              </div>
+
+              <div class="form-field form-field--full">
+                <p class="form-notice">No pedimos cédula, ingresos ni pagos para agendar tu orientación. Verifica siempre los <a href="../canales-oficiales/">canales oficiales</a>.</p>
+              </div>
+
+              <div class="form-field form-field--full">
+                <button class="btn btn--primary" type="submit" style="width: 100%;">Solicitar mi horario de orientación</button>
+              </div>
+            </div>
+
+            <div class="form-status" data-form-status role="status" aria-live="polite"></div>
+
+            <div data-form-wa-wrap hidden style="margin-top: 12px;">
+              <p style="font-size: var(--text-sm); margin-bottom: 10px;"><strong>Solicitud preparada:</strong> confírmala ahora mismo por el WhatsApp oficial de NEXUS.</p>
+              <div class="btn-group">
+                <a class="btn btn--secondary btn--sm" href="#" target="_blank" rel="noopener noreferrer" data-form-wa-link>Confirmar por WhatsApp</a>
+                <button class="btn btn--outline btn--sm" type="button" data-form-copy>Copiar resumen</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- 3 pasos simples horizontales (extrapolados de /apertura/) -->
+      <section aria-label="Cómo funciona la jornada de apertura">
+        <div class="apertura-steps">
+          <article class="apertura-step">
+            <span class="apertura-step__num">1</span>
+            <h2>Cuéntanos tu meta</h2>
+            <p>Desde tu teléfono, en un par de minutos. Solo indicas tu nombre, WhatsApp, ciudad y la categoría de tu interés.</p>
+          </article>
+          <article class="apertura-step">
+            <span class="apertura-step__num">2</span>
+            <h2>Confirma día y hora</h2>
+            <p>Un asesor te escribe desde un canal oficial para confirmar tu horario y explicarte qué información revisarán juntos.</p>
+          </article>
+          <article class="apertura-step">
+            <span class="apertura-step__num">3</span>
+            <h2>Recibe tu ficha por escrito</h2>
+            <p>Conoce las opciones vigentes, requisitos y condiciones de entrega con total calma antes de tomar cualquier decisión.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Tarjeta de sede y verificación -->
+      <section class="apertura-location" aria-label="Ubicación y horario de atención">
+        <div class="apertura-location__info">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div>
+            <strong>Sede NEXUS Guatire:</strong> <span data-bind="sede.direccion">Guatire, estado Miranda</span><br>
+            <span>Horario de atención: <span data-bind="apertura.horarioCita">Lunes a viernes · Mañana y tarde (confirmar cita previa)</span></span>
+          </div>
+        </div>
+        <div class="btn-group">
+          <a class="btn btn--outline btn--sm" href="../sedes/guatire/">Ver sede</a>
+          <a class="btn btn--outline-teal btn--sm" href="../canales-oficiales/">Verificar canales oficiales</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="apertura-footer">
+    <div class="container apertura-footer__inner">
+      <div>
+        <strong>NEXUS Soluciones Financieras</strong> · NEXUS llegó para quedarse. · Condiciones actualizadas al <span data-bind="legal.vigenciaFecha">29 de diciembre de 2026</span>.
+      </div>
+      <div class="apertura-footer__links">
+        <a href="../canales-oficiales/">Canales oficiales</a>
+        <a href="../privacidad/">Privacidad</a>
+        <a href="../terminos/">Términos</a>
+        <a href="../cookies/">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Barra fija inferior móvil -->
+  <div class="mobile-sticky-bar" role="region" aria-label="Acciones rápidas">
+    <a class="btn btn--outline-teal" href="#" data-wa-type="apertura">WhatsApp</a>
+    <a class="btn btn--primary" href="#formulario-apertura">Agendar cita</a>
+  </div>
+
+  <!-- Aviso de cookies -->
+  <aside id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Preferencias de cookies" hidden>
+    <p class="cookie-banner__text">Usamos cookies necesarias y, si lo autorizas, de medición. <a href="../cookies/">Cookies</a> · <a href="../privacidad/">Privacidad</a></p>
+    <div class="cookie-banner__actions">
+      <button class="btn btn--primary btn--sm" type="button" data-cookie-choice="all">Aceptar</button>
+      <button class="btn btn--outline btn--sm" type="button" data-cookie-choice="necessary">Rechazar</button>
+    </div>
+  </aside>
+
+  <script src="../assets/js/nexus-config.js"></script>
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

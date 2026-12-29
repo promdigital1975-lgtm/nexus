@@ -1,0 +1,6 @@
+{
+  "projects": {
+    "default": "tenacious-collector-zc43l",
+    "production": "tenacious-collector-zc43l"
+  }
+}
