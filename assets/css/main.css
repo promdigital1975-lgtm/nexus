@@ -1890,7 +1890,9 @@ ul, ol {
     width: 100%;
   }
 
-  .cta-band__actions .btn {
+  .cta-band__actions .btn,
+  .card .btn-group,
+  .card .btn-group .btn {
     width: 100%;
   }
 }

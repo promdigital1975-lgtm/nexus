@@ -219,4 +219,20 @@
   .apertura-steps {
     grid-template-columns: 1fr;
   }
+
+  .apertura-location {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .apertura-location .btn-group {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .apertura-location .btn {
+    width: 100%;
+  }
 }
+
