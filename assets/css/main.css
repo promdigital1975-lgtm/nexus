@@ -1943,16 +1943,17 @@ ul, ol {
 }
 
 .nexus-banner__viewport {
-  position: relative;
+  display: grid;
   width: 100%;
-  min-height: clamp(320px, 44vw, 470px);
+  min-height: clamp(340px, 44vw, 470px);
 }
 
 .nexus-banner__slide {
-  position: absolute;
-  inset: 0;
+  grid-area: 1 / 1;
+  position: relative;
   opacity: 0;
   visibility: hidden;
+  pointer-events: none;
   transition: opacity 650ms var(--ease), visibility 650ms var(--ease);
   display: flex;
   align-items: flex-end;
@@ -1961,6 +1962,7 @@ ul, ol {
 .nexus-banner__slide.is-active {
   opacity: 1;
   visibility: visible;
+  pointer-events: auto;
   z-index: 2;
 }
 
@@ -2184,14 +2186,26 @@ ul, ol {
   }
 
   .nexus-banner__viewport {
-    min-height: 360px;
+    min-height: 0;
+  }
+
+  .nexus-banner__slide {
+    align-items: center;
+  }
+
+  .nexus-banner__content {
+    padding: 24px 18px 78px;
+  }
+
+  .nexus-banner__heading {
+    font-size: 1.4rem;
   }
 
   .nexus-banner__overlay {
     background: linear-gradient(
       180deg,
-      rgba(8, 43, 84, 0.34) 0%,
-      rgba(8, 43, 84, 0.84) 55%,
+      rgba(8, 43, 84, 0.72) 0%,
+      rgba(8, 43, 84, 0.86) 55%,
       rgba(8, 43, 84, 0.94) 100%
     );
   }
